@@ -25,3 +25,4 @@ where,
    **argumentsArray** will be an array
 
     Bind - It returns new function,allowing you to pass any number of arguments
+   `func.bind(thisObj, arg1, arg2, ..., argN);`
